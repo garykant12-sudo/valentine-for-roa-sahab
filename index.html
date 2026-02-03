@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Form</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        max-width: 420px;
+        width: 92%;
+    }
+    h1 {
+        color: #ff4d6d;
+        margin-bottom: 10px;
+    }
+    h2 {
+        font-weight: normal;
+        margin-top: 0;
+    }
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+        margin: 15px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    #yes {
+        background-color: #ff4d6d;
+        color: white;
+    }
+    #no {
+        background-color: #ccc;
+        position: absolute;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hey Roa Sahab urf swati ❤️</h1>
+    <h2>Will you be my Valentine and permanent partner in crime?</h2>
+    <p>I promise chocolates, memes, long calls, and unlimited hugs. Lifetime subscription. No cancellation allowed 😌</p>
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+</div>
+
+<script>
+const noButton = document.getElementById('no');
+noButton.addEventListener('mouseover', function() {
+    const x = Math.floor(Math.random() * window.innerWidth);
+    const y = Math.floor(Math.random() * window.innerHeight);
+    noButton.style.left = x + 'px';
+    noButton.style.top = y + 'px';
+});
+
+document.getElementById('yes').addEventListener('click', () => {
+    alert("YAY ❤️ You just made me the happiest person alive. Screenshot this. This is legally binding now 😌");
+});
+</script>
+
+</body>
+</html>
